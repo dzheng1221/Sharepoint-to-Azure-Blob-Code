@@ -14,7 +14,7 @@ DRIVE_ID = os.getenv("DRIVE_ID")
 
 # Step 1: Interactive authentication (no app registration needed)
 # Using a well-known public client that supports the required scopes
-CLIENT_ID = "14d82eec-204b-4c2f-b7e8-296a70dab67e"  # Microsoft Graph PowerShell
+CLIENT_ID = ""  # Microsoft Graph PowerShell
 AUTHORITY = "https://login.microsoftonline.com/common"
 SCOPES = [
     "https://graph.microsoft.com/Files.Read.All",
@@ -125,3 +125,4 @@ if failed_uploads:
     print(f"Failed uploads: {failed_uploads}")
 print(f"Destination: Azure Blob container '{AZURE_CONTAINER_NAME}'")
 print(f"No local files saved - all uploaded directly to cloud!")
+
